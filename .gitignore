@@ -8,7 +8,7 @@ venv/
 *.pt
 *.pth
 *.h5
-outputs/*.png
-!outputs/.gitkeep
+
+
 .ipynb_checkpoints/
 .DS_Store
