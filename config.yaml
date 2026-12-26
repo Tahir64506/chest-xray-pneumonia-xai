@@ -1,21 +1,21 @@
 dataset:
-  kagglehub_id: "nih-chest-xrays/sample"
-  csv_filename: "sample_labels.csv"
+  kagglehub_id: "paultimothymooney/chest-xray-pneumonia"
   image_size: 224
   test_size: 0.15
   val_size_of_trainval: 0.1765
   random_state: 42
 
 training:
-  model_name: "densenet121"
   dropout: 0.3
   batch_size: 32
   num_workers: 2
-  epochs: 5
-  learning_rate: 1.0e-4
+  head_epochs: 2          # backbone frozen
+  finetune_epochs: 10     # whole network
+  head_lr: 1.0e-3
+  finetune_lr: 1.0e-5
   weight_decay: 1.0e-4
-  checkpoint_path: "best_densenet121_nih.pt"
+  patience: 3             # early stopping on validation PR-AUC
+  checkpoint_path: "best_densenet121.pt"
 
 evaluation:
-  default_threshold: 0.5
   outputs_dir: "outputs"
