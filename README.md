@@ -62,12 +62,12 @@ python app.py --config config.yaml --checkpoint best_densenet121_nih.pt --share
 
 ## Model Weights & Release (`v1.0.0`)
 
-The trained **DenseNet-121** checkpoint (`best_densenet121_nih.pt`, ~27 MB) is published on the [GitHub Releases](https://github.com/Tahir64506/chest-xray-pneumonia-xai/releases/tag/v1.0.0) page rather than tracked in Git history.
+The trained **DenseNet-121** checkpoint (`best_densenet121_nih.pt`, ~27 MB) is excluded from Git commits via `.gitignore` and published on the [GitHub Releases](https://github.com/Tahir64506/chest-xray-pneumonia-xai/releases/tag/v1.0.0) page.
 
 1. Download `best_densenet121_nih.pt` from the `v1.0.0` release assets and place it in the project root (`chest-xray-pneumonia-xai/best_densenet121_nih.pt`).
 2. Run evaluation or launch the Gradio interface:
-   ```bash
-   python -m src.evaluate --config config.yaml --checkpoint best_densenet121_nih.pt
-   python app.py --config config.yaml --checkpoint best_densenet121_nih.pt --share
 
-Large binary checkpoints (`best_densenet121_nih.pt`, ~27 MB) are excluded via `.gitignore`. Store trained weights in Google Drive or attach them as a GitHub Release.
+```bash
+python -m src.evaluate --config config.yaml --checkpoint best_densenet121_nih.pt
+python app.py --config config.yaml --checkpoint best_densenet121_nih.pt --share
+```
