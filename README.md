@@ -21,6 +21,8 @@ python -m src.evaluate
 python app.py --share
 ```
 
+To skip training, download `best_densenet121.pt` from the [v2.0.0 release](https://github.com/Tahir64506/chest-xray-pneumonia-xai/releases/tag/v2.0.0) into the project folder, then run `python app.py --share`.
+
 ## Results
 Test split: 880 images (618 pneumonia, 262 normal), threshold 0.51 chosen on validation data.
 
@@ -35,6 +37,7 @@ Test split: 880 images (618 pneumonia, 262 normal), threshold 0.51 chosen on val
 | F1 | 0.983 |
 
 These come from the same single-source dataset of children's X-rays. They are not evidence of performance on adults or other hospitals.
+
 ![Confusion matrix](outputs/confusion_matrix.png)
 ![Grad-CAM example](outputs/gradcam_example.png)
 
@@ -55,3 +58,6 @@ Grad-CAM is not reliable evidence of where disease is. In the first example the 
 The original notebook is kept in `notebooks/NIH_Chest_XRay_Pneumonia_GradCAM.ipynb`.
 
 On the NIH sample (62 pneumonia images of 5,606) the model reached test ROC-AUC 0.686 and precision 0.038, too little data to be useful. Release `v1.0.0` holds those weights, which do not load with the current code.
+
+## License
+Code: [MIT](LICENSE). The dataset is not included and keeps its own license on Kaggle.
