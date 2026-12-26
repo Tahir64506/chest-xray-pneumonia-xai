@@ -23,6 +23,17 @@ python app.py --share
 
 Full metrics: [`outputs/metrics.json`](outputs/metrics.json)
 
+## App screenshots (test images)
+Predicted pneumonia (score 1.0000):
+
+![Predicted pneumonia](screenshots/test_pneumonia_prediction.png)
+
+Predicted no pneumonia (score 0.1801):
+
+![Predicted no pneumonia](screenshots/test_normal_prediction.png)
+
+Grad-CAM is not reliable evidence of where disease is. In the first example the strongest hotspot is near external wires at the shoulder, and in the second the hotspots are on the shoulders, outside the lungs.
+
 ## Earlier experiment
 The original notebook is kept in `notebooks/NIH_Chest_XRay_Pneumonia_GradCAM.ipynb`.
 
