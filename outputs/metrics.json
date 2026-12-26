@@ -1,0 +1,27 @@
+{
+  "dataset": "nih-chest-xrays/sample",
+  "unique_images": 5606,
+  "pneumonia_positive_total": 62,
+  "splits": {
+    "train": {
+      "total": 3897,
+      "positive": 43
+    },
+    "val": {
+      "total": 868,
+      "positive": 8
+    },
+    "test": {
+      "total": 841,
+      "positive": 11
+    }
+  },
+  "best_val_roc_auc": 0.5456,
+  "test_metrics_threshold_0_5": {
+    "roc_auc": 0.686,
+    "accuracy": 0.8728,
+    "precision": 0.0385,
+    "recall": 0.3636,
+    "f1_score": 0.0696
+  }
+}

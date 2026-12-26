@@ -1,0 +1,21 @@
+dataset:
+  kagglehub_id: "nih-chest-xrays/sample"
+  csv_filename: "sample_labels.csv"
+  image_size: 224
+  test_size: 0.15
+  val_size_of_trainval: 0.1765
+  random_state: 42
+
+training:
+  model_name: "densenet121"
+  dropout: 0.3
+  batch_size: 32
+  num_workers: 2
+  epochs: 5
+  learning_rate: 1.0e-4
+  weight_decay: 1.0e-4
+  checkpoint_path: "best_densenet121_nih.pt"
+
+evaluation:
+  default_threshold: 0.5
+  outputs_dir: "outputs"
