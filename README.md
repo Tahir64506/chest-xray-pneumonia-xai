@@ -1,5 +1,9 @@
 # Chest X-Ray Pneumonia Detection (PyTorch + Grad-CAM + Gradio)
 
+[![Code](https://img.shields.io/badge/Code-Open_in_Colab-F9AB00?logo=googlecolab)](https://colab.research.google.com/github/Tahir64506/chest-xray-pneumonia-xai/blob/main/notebooks/Pneumonia_GradCAM.ipynb)
+[![Demo](https://img.shields.io/badge/Demo-Run_in_Colab-2EA44F?logo=googlecolab)](https://colab.research.google.com/github/Tahir64506/chest-xray-pneumonia-xai/blob/main/notebooks/Demo.ipynb)
+[![Release](https://img.shields.io/badge/Release-v2.0.0-0969DA?logo=github)](https://github.com/Tahir64506/chest-xray-pneumonia-xai/releases/tag/v2.0.0)
+
 DenseNet-121 transfer learning with a patient-grouped split, a validation-chosen threshold, Grad-CAM and a Gradio app.
 
 > Educational and research use only. Not for clinical diagnosis.
@@ -18,6 +22,19 @@ python app.py --share
 ```
 
 ## Results
+Test split: 880 images (618 pneumonia, 262 normal), threshold 0.51 chosen on validation data.
+
+| Metric | Value |
+|---|---|
+| ROC-AUC | 0.991 |
+| PR-AUC | 0.996 |
+| Accuracy | 97.6% |
+| Sensitivity | 98.2% |
+| Specificity | 96.2% |
+| Precision | 98.4% |
+| F1 | 0.983 |
+
+These come from the same single-source dataset of children's X-rays. They are not evidence of performance on adults or other hospitals.
 ![Confusion matrix](outputs/confusion_matrix.png)
 ![Grad-CAM example](outputs/gradcam_example.png)
 
