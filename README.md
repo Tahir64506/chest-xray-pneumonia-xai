@@ -43,6 +43,20 @@ These come from the same single-source dataset of children's X-rays. They are no
 
 Full metrics: [`outputs/metrics.json`](outputs/metrics.json)
 
+## External test (RSNA, no retraining)
+2,000 randomly sampled images (434 positive) from the RSNA Pneumonia Detection Challenge, mostly adults, with the same threshold.
+
+| Metric | Internal test | RSNA |
+|---|---|---|
+| ROC-AUC | 0.991 | 0.799 |
+| PR-AUC | 0.996 | 0.484 |
+| Sensitivity | 98.2% | 96.8% |
+| Specificity | 96.2% | 27.1% |
+
+The model does not generalise well: it flags about half of normal images and 90% of abnormal images without lung opacity. The Grad-CAM peak falls inside a marked box for 22.6% of positives (12.2% expected by chance).
+
+Full metrics: [`outputs/rsna_metrics.json`](outputs/rsna_metrics.json). Run with `python -m src.evaluate_rsna` (needs `pydicom` and Kaggle access to the competition).
+
 ## App screenshots (test images)
 Predicted pneumonia (score 1.0000):
 
