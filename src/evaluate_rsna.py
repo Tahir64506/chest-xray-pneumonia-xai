@@ -92,5 +92,6 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--dataset_path")
     parser.add_argument("--limit", type=int, default=2000)
+    parser.add_argument("--config", default="config.yaml")
     args = parser.parse_args()
-    main(args.dataset_path, args.limit)
+    main(args.dataset_path, args.limit, args.config)
