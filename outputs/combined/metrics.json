@@ -1,0 +1,18 @@
+{
+  "threshold_from_validation": 0.41645097732543945,
+  "test_images": 880,
+  "test_pneumonia": 618,
+  "roc_auc": 0.9931322414091257,
+  "pr_auc": 0.9969541674241482,
+  "accuracy": 0.9738636363636364,
+  "sensitivity": 0.9789644012944984,
+  "specificity": 0.9618320610687023,
+  "precision": 0.983739837398374,
+  "f1": 0.981346309813463,
+  "confusion_matrix": {
+    "tn": 252,
+    "fp": 10,
+    "fn": 13,
+    "tp": 605
+  }
+}

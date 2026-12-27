@@ -57,6 +57,23 @@ The model does not generalise well: it flags about half of normal images and 90%
 
 Full metrics: [`outputs/rsna_metrics.json`](outputs/rsna_metrics.json). Run with `python -m src.evaluate_rsna` (needs `pydicom` and Kaggle access to the competition).
 
+## Combined training (children + RSNA)
+Retrained on the children's X-rays plus 6,000 RSNA images (training and validation), with the same 2,000 RSNA test images held out. Threshold 0.42, chosen on validation data.
+
+| Metric | Children only | Combined |
+|---|---|---|
+| Children's test ROC-AUC | 0.991 | 0.993 |
+| Children's test sensitivity / specificity | 98.2% / 96.2% | 97.9% / 96.2% |
+| RSNA ROC-AUC | 0.799 | 0.871 |
+| RSNA PR-AUC | 0.484 | 0.650 |
+| RSNA sensitivity | 96.8% | 68.2% |
+| RSNA specificity | 27.1% | 87.0% |
+| Grad-CAM peak inside box (chance 12.2%) | 22.6% | 27.9% |
+
+Ranking on RSNA improved and false alarms fell sharply, but the new threshold misses about 32% of positive RSNA cases. This is not suitable for clinical use.
+
+Full metrics: [`outputs/combined/`](outputs/combined). Run `python -m src.train_combined --rsna_path <folder>`.
+
 ## App screenshots (test images)
 Predicted pneumonia (score 1.0000):
 

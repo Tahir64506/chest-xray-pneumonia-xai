@@ -1,0 +1,15 @@
+{
+  "images": 2000,
+  "positives": 434,
+  "threshold": 0.41645097732543945,
+  "roc_auc": 0.8710118826915265,
+  "pr_auc": 0.6504288172144361,
+  "sensitivity": 0.6820276497695853,
+  "specificity": 0.8703703703703703,
+  "false_positive_rate_by_class": {
+    "No Lung Opacity / Not Normal": 0.22423556058890148,
+    "Normal": 0.007320644216691069
+  },
+  "gradcam_peak_inside_box": 0.27880184331797236,
+  "expected_by_chance": 0.12247157287454152
+}
