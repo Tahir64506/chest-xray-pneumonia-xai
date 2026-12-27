@@ -2,7 +2,7 @@
 
 [![Code](https://img.shields.io/badge/Code-Open_in_Colab-F9AB00?logo=googlecolab)](https://colab.research.google.com/github/Tahir64506/chest-xray-pneumonia-xai/blob/main/notebooks/Pneumonia_GradCAM.ipynb)
 [![Demo](https://img.shields.io/badge/Demo-Run_in_Colab-2EA44F?logo=googlecolab)](https://colab.research.google.com/github/Tahir64506/chest-xray-pneumonia-xai/blob/main/notebooks/Demo.ipynb)
-[![Release](https://img.shields.io/badge/Release-v2.0.0-0969DA?logo=github)](https://github.com/Tahir64506/chest-xray-pneumonia-xai/releases/tag/v2.0.0)
+[![Release](https://img.shields.io/badge/Release-v3.0.0-0969DA?logo=github)](https://github.com/Tahir64506/chest-xray-pneumonia-xai/releases/tag/v3.0.0)
 
 DenseNet-121 transfer learning with a patient-grouped split, a validation-chosen threshold, Grad-CAM and a Gradio app.
 
@@ -22,6 +22,8 @@ python app.py --share
 ```
 
 To skip training, download `best_densenet121.pt` from the [v2.0.0 release](https://github.com/Tahir64506/chest-xray-pneumonia-xai/releases/tag/v2.0.0) into the project folder, then run `python app.py --share`.
+
+To use the newer combined model, download `best_densenet121_combined.pt` from the [v3.0.0 release](https://github.com/Tahir64506/chest-xray-pneumonia-xai/releases/tag/v3.0.0) into the project folder, then run `python app.py --config config_combined.yaml --share`. The Demo button still runs the v2.0.0 model.
 
 ## Results
 Test split: 880 images (618 pneumonia, 262 normal), threshold 0.51 chosen on validation data.
@@ -43,7 +45,7 @@ These come from the same single-source dataset of children's X-rays. They are no
 
 Full metrics: [`outputs/metrics.json`](outputs/metrics.json)
 
-## External test (RSNA, no retraining)
+## External test of the v2.0.0 model (RSNA, no retraining)
 2,000 randomly sampled images (434 positive) from the RSNA Pneumonia Detection Challenge, mostly adults, with the same threshold.
 
 | Metric | Internal test | RSNA |
