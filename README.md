@@ -1,7 +1,7 @@
 # Chest X-Ray Pneumonia Detection (PyTorch + Grad-CAM + Gradio)
 
-[![Code](https://img.shields.io/badge/Code-Open_in_Colab-F9AB00?logo=googlecolab)](https://colab.research.google.com/github/Tahir64506/chest-xray-pneumonia-xai/blob/main/notebooks/Combined_Training.ipynb)
 [![First experiment](https://img.shields.io/badge/First_experiment-Open_in_Colab-6E7781?logo=googlecolab)](https://colab.research.google.com/github/Tahir64506/chest-xray-pneumonia-xai/blob/main/notebooks/NIH_Chest_XRay_Pneumonia_GradCAM.ipynb)
+[![Code](https://img.shields.io/badge/Code-Open_in_Colab-F9AB00?logo=googlecolab)](https://colab.research.google.com/github/Tahir64506/chest-xray-pneumonia-xai/blob/main/notebooks/Combined_Training.ipynb)
 [![Demo](https://img.shields.io/badge/Demo-Run_in_Colab-2EA44F?logo=googlecolab)](https://colab.research.google.com/github/Tahir64506/chest-xray-pneumonia-xai/blob/main/notebooks/Demo.ipynb)
 [![Release](https://img.shields.io/badge/Release-v3.0.0-0969DA?logo=github)](https://github.com/Tahir64506/chest-xray-pneumonia-xai/releases/tag/v3.0.0)
 
