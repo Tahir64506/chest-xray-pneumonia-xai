@@ -23,7 +23,7 @@ python app.py --share
 
 To skip training, download `best_densenet121.pt` from the [v2.0.0 release](https://github.com/Tahir64506/chest-xray-pneumonia-xai/releases/tag/v2.0.0) into the project folder, then run `python app.py --share`.
 
-To use the newer combined model, download `best_densenet121_combined.pt` from the [v3.0.0 release](https://github.com/Tahir64506/chest-xray-pneumonia-xai/releases/tag/v3.0.0) into the project folder, then run `python app.py --config config_combined.yaml --share`. The Demo button runs this v3.0.0 model. The app screenshots below are from v2.0.0.
+To use the newer combined model, download `best_densenet121_combined.pt` from the [v3.0.0 release](https://github.com/Tahir64506/chest-xray-pneumonia-xai/releases/tag/v3.0.0) into the project folder, then run `python app.py --config config_combined.yaml --share`. The Demo button runs this v3.0.0 model.
 
 ## Results
 Test split: 880 images (618 pneumonia, 262 normal), threshold 0.51 chosen on validation data.
@@ -76,16 +76,16 @@ Ranking on RSNA improved and false alarms fell sharply, but the new threshold mi
 
 Full metrics: [`outputs/combined/`](outputs/combined). Run `python -m src.train_combined --rsna_path <folder>`.
 
-## App screenshots (test images)
-Predicted pneumonia (score 1.0000):
+## App screenshots (v3.0.0)
+Predicted pneumonia (score 0.9998):
 
 ![Predicted pneumonia](screenshots/test_pneumonia_prediction.png)
 
-Predicted no pneumonia (score 0.1801):
+Predicted no pneumonia (score 0.0055):
 
 ![Predicted no pneumonia](screenshots/test_normal_prediction.png)
 
-Grad-CAM is not reliable evidence of where disease is. In the first example the strongest hotspot is near external wires at the shoulder, and in the second the hotspots are on the shoulders, outside the lungs.
+Grad-CAM is not reliable evidence of where disease is. In the second example the hotspot is at the image edge near the side marker, outside the lungs.
 
 ## Earlier experiment
 The original notebook is kept in `notebooks/NIH_Chest_XRay_Pneumonia_GradCAM.ipynb`.
