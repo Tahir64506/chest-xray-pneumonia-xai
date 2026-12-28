@@ -23,7 +23,7 @@ python app.py --share
 
 To skip training, download `best_densenet121.pt` from the [v2.0.0 release](https://github.com/Tahir64506/chest-xray-pneumonia-xai/releases/tag/v2.0.0) into the project folder, then run `python app.py --share`.
 
-To use the newer combined model, download `best_densenet121_combined.pt` from the [v3.0.0 release](https://github.com/Tahir64506/chest-xray-pneumonia-xai/releases/tag/v3.0.0) into the project folder, then run `python app.py --config config_combined.yaml --share`. The Demo button still runs the v2.0.0 model.
+To use the newer combined model, download `best_densenet121_combined.pt` from the [v3.0.0 release](https://github.com/Tahir64506/chest-xray-pneumonia-xai/releases/tag/v3.0.0) into the project folder, then run `python app.py --config config_combined.yaml --share`. The Demo button runs this v3.0.0 model. The app screenshots below are from v2.0.0.
 
 ## Results
 Test split: 880 images (618 pneumonia, 262 normal), threshold 0.51 chosen on validation data.
